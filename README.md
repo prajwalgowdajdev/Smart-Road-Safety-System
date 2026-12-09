@@ -49,13 +49,13 @@ The system consists of
 * LEDs and a buzzer. 
 These components are arranged inside a protective enclosure.
 
-9. Results
+9. Results 
 The prototype is designed to detect helmet usage and alcohol presence and provide warning indications through LEDs and a buzzer. Actual performance should be documented based on testing.
 
-10. Conclusion
+11. Conclusion
 The Smart Road Safety System provides a cost-effective approach to improving road safety through sensor-based monitoring and warning indications.
 
-11. Future scope
+12. Future scope
 * GPS-based accident location tracking.
 * GSM-based emergency SMS alerts.
 * Improved sensor accuracy.

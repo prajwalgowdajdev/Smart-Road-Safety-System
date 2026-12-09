@@ -29,15 +29,15 @@ Sensors collect information from the surroundings. The Arduino processes the sen
 
 6. Working principle
 * SAFE CONDITION
-       |
+       
 * Helmet worn + No alcohol detected
-       |
+       
 * Green LED glows
-       |
+       
 * WARNING CONDITION
-       |
+       
 * Helmet not worn OR alcohol detected
-       |
+       
 * Red LED glows + Buzzer activates
 
 8. System design

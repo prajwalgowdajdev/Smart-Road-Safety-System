@@ -28,19 +28,19 @@ Component	Purpose
 Sensors collect information from the surroundings. The Arduino processes the sensor data and generates appropriate outputs through LEDs and a buzzer.
 
 6. Working principle
-SAFE CONDITION
+* SAFE CONDITION
        |
-Helmet worn + No alcohol detected
+* Helmet worn + No alcohol detected
        |
-Green LED glows
+* Green LED glows
        |
-WARNING CONDITION
+* WARNING CONDITION
        |
-Helmet not worn OR alcohol detected
+* Helmet not worn OR alcohol detected
        |
-Red LED glows + Buzzer activates
+* Red LED glows + Buzzer activates
 
-7. System design
+8. System design
 The system consists of
 * Arduino UNO.
 * MQ-3 alcohol sensor.
